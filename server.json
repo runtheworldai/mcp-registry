@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.runtheworldai/runner",
-  "title": "Runner",
-  "description": "Connect Runner to Claude or ChatGPT, then ask about your business in a chat.",
-  "version": "0.31.0",
+  "title": "Runner AI by Run The World",
+  "description": "Your AI marketing and sales team: social media posts, LinkedIn, CRM deals, ads and analytics.",
+  "version": "0.32.0",
   "websiteUrl": "https://www.runtheworld.ai/guides/use-runner-in-claude-and-chatgpt",
   "icons": [
     {
