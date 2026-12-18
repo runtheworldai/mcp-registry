@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.runtheworldai/runner",
-  "title": "Runner AI — Business Super Intelligence",
-  "description": "Business Super Intelligence: AI Super Advisors for marketing, sales, CRM deals, ads and analytics.",
-  "version": "0.33.0",
+  "title": "Runner AI by Run The World",
+  "description": "Business Super Intelligence: know how your business is doing, then move posts, leads, deals and ads.",
+  "version": "0.34.0",
   "websiteUrl": "https://www.runtheworld.ai/guides/use-runner-in-claude-and-chatgpt",
   "icons": [
     {
